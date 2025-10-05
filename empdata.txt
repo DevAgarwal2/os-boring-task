@@ -1,0 +1,4 @@
+101  Ramesh  Manager  HR  50000
+102  Suresh  Clerk  Sales  25000
+103  Anita  Technician  IT  30000
+104  Raj  Manager  Admin  45000
